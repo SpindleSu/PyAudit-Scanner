@@ -1,54 +1,58 @@
-# PyAudit-Scanner 🛡️
+# 🛡️ PyAudit-Scanner
 
-**PyAudit-Scanner** es una herramienta ligera de reconocimiento de red desarrollada en Python. Está diseñada para auditores de sistemas y entusiastas de la ciberseguridad que necesitan identificar rápidamente puertos abiertos y servicios activos en un objetivo (IP o dominio).
+![Python](https://shields.io)
+![Linux](https://shields.io)
+![License](https://shields.io)
 
----
-
-## 🚀 Características
-- **Entrada Dinámica:** Permite introducir cualquier IP o dominio en tiempo real.
-- **Validación de Objetivos:** Comprueba si el host es alcanzable antes de iniciar el escaneo.
-- **Escaneo Optimizado:** Enfocado en los 15 puertos más comunes y críticos (SSH, HTTP, FTP, RDP, etc.).
-- **Manejo de Errores:** Control de interrupciones (Ctrl+C) y errores de resolución de red de forma limpia.
+**PyAudit-Scanner** es una herramienta ligera y eficiente de reconocimiento de red desarrollada en Python. Diseñada para auditores de sistemas y entusiastas de la ciberseguridad que buscan identificar rápidamente la superficie de exposición de un objetivo.
 
 ---
 
-## 📁 Estructura del Proyecto
-- `src/scanner.py`: Script principal con la lógica de conexión por sockets.
-- `requirements.txt`: Información sobre dependencias (librerías estándar).
-- `.gitignore`: Filtro para evitar la subida de archivos temporales al repositorio.
+## 🚀 Características Principales
 
----
+*   **Entrada Dinámica:** Soporte para direcciones IP y nombres de dominio en tiempo real.
+*   **Validación Activa:** Verificación de disponibilidad del host (ICMP/Connectivity) antes del escaneo.
+*   **Escaneo Crítico:** Análisis optimizado de los 15 puertos más explotados (SSH, HTTP, RDP, etc.).
+*   **Resiliencia:** Manejo robusto de excepciones de red e interrupciones de usuario (`Ctrl+C`).
+
+## 📊 Matriz de Puertos Auditados
+
+
+| Categoría | Puertos | Servicios |
+| :--- | :--- | :--- |
+| **Web** | 80, 443, 8080 | HTTP, HTTPS, Proxy |
+| **Acceso Remoto** | 22, 23, 3389 | SSH, Telnet, RDP |
+| **Transferencia** | 21, 25, 110 | FTP, SMTP, POP3 |
+| **Bases de Datos** | 3306, 5432 | MySQL, PostgreSQL |
 
 ## 🛠️ Instalación y Uso
 
 1. **Clonar el repositorio:**
    ```bash
    git clone https://github.com
-   ```
-
-2. **Navegar a la carpeta:**
-   ```bash
    cd PyAudit-Scanner
    ```
 
-3. **Ejecutar la herramienta:**
+2. **Ejecutar la herramienta:**
    ```bash
-   python src/scanner.py
+   python3 src/scanner.py
    ```
 
----
+## 📂 Estructura del Proyecto
 
-## 📊 Puertos Auditados
-La herramienta verifica servicios clave como:
-- **Web:** 80, 443, 8080
-- **Administración:** 22 (SSH), 23 (Telnet), 3389 (RDP)
-- **Transferencia:** 21 (FTP), 25 (SMTP)
-- **Bases de Datos:** 3306 (MySQL), 5432 (PostgreSQL)
-
----
-
-## ⚠️ Descargo de Responsabilidad (Disclaimer)
-Este software ha sido creado exclusivamente con fines **educativos y de auditoría ética**. El autor no se hace responsable del uso indebido de esta herramienta. No realices escaneos sobre activos de los que no tengas autorización explícita por escrito.
+```text
+PyAudit-Scanner/
+├── src/
+│   └── scanner.py      # Lógica principal de Sockets
+├── requirements.txt    # Dependencias del proyecto
+└── .gitignore          # Filtro de archivos temporales
+```
 
 ---
-**Desarrollado por:** Spindle
+
+## ⚠️ Aviso Legal (Disclaimer)
+
+Este software ha sido creado exclusivamente con fines **educativos y de auditoría ética**. El autor no se hace responsable del uso indebido de esta herramienta. **No realices escaneos sobre activos sin autorización expresa.**
+
+---
+**Desarrollado por:** [Juan A. Cañaveras González](https://linkedin.com)
