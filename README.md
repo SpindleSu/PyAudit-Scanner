@@ -51,4 +51,4 @@ La herramienta verifica servicios clave como:
 Este software ha sido creado exclusivamente con fines **educativos y de auditoría ética**. El autor no se hace responsable del uso indebido de esta herramienta. No realices escaneos sobre activos de los que no tengas autorización explícita por escrito.
 
 ---
-**Desarrollado por:** [Tu Nombre o Usuario de GitHub]
+**Desarrollado por:** Spindle
